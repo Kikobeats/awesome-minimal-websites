@@ -11,6 +11,7 @@
 - https://andromeda.ai/
 - https://sfcompute.com/
 - https://circlelabs.xyz/
+- https://pierre.computer/
 - https://ajkprojects.com/
 - https://alexgajewski.org/
 - https://awesomekling.com/
